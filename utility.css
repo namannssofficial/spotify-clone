@@ -1,0 +1,39 @@
+.flex{
+    display: flex;
+}
+.justify-content{
+    justify-content: center;
+}
+.align-items{
+    align-items: center;
+}
+.bor{
+    border: 2px solid #1f1f1f;
+    margin: 5.55px;
+    border-radius: 10px;
+}
+.logo{
+    height: 30px;
+    width: 30px;
+}
+
+.scroller {
+    overflow-y: scroll; 
+    scrollbar-color: hsla(0, 0%, 100%, .3) #202022;
+}
+.line{
+    border: 0.1px solid #7c7c7c;
+    height: 21px;
+    display: none;
+}
+.btnHtde{
+    left: -0%;
+}
+.btnHtde2{
+    display: none;
+}
+@media screen and (max-width: 1496px){
+    .bor {
+        margin: 3.55px
+    }
+}

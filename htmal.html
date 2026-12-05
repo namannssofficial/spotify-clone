@@ -1,0 +1,86 @@
+<!-- <li>
+    <img src="https://i.scdn.co/image/ab67616d00001e02aad3f4b601ae8763b3fc4e88" alt=""> 
+    <div class="songNameArtist">
+        <div class="song">
+            <p>GLORY</p>
+        </div>
+        <div class="Artist">
+            <p>Album  • Yo Yo Honey Singh</p>
+        </div>
+    </div>
+</li> -->
+<!-- <div class="song-btn-img">
+    <img id="songimg" src="https://i.scdn.co/image/ab67616d00001e02aad3f4b601ae8763b3fc4e88" alt=""> 
+</div>
+<div class="songNameArtist">
+    <div class="song">
+        <p>${track}</p>
+    </div>
+    <div class="Artist">
+        <p>Album • $${Artist}</p>
+    </div>
+</div> -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+</head>
+<body>
+    <div class="cardMobile">
+        <div class="MobileSongImg">
+            <img id="songImage" src="https://i.scdn.co/image/ab67616d00001e022f3688267f66cb968a7c8e75" alt="">
+        </div>
+        <div class="MobileNameSong">
+            <div class="ArtistSong">
+                <p>Japji Sahib</p>
+            </div>
+            <div class="ArtistName">
+                <p>Bhai Manpreet Singh Ji Kanpuri</p>
+            </div>
+        </div>
+    </div>
+    <script>
+        function setBackgroundFromImage() {
+            const img = document.getElementById('songImage');
+            const canvas = document.createElement('canvas');
+            const ctx = canvas.getContext('2d');
+
+            // Wait until the image has loaded
+            img.onload = () => {
+                canvas.width = img.width;
+                canvas.height = img.height;
+                ctx.drawImage(img, 0, 0, img.width, img.height);
+
+                // Get the pixel data from the entire image
+                const imageData = ctx.getImageData(0, 0, canvas.width, canvas.height).data;
+                let r = 0, g = 0, b = 0, count = 0;
+
+                for (let i = 0; i < imageData.length; i += 4) {
+                    r += imageData[i];
+                    g += imageData[i + 1];
+                    b += imageData[i + 2];
+                    count++;
+                }
+
+                // Calculate average color and apply transparency
+                r = Math.floor(r / count);
+                g = Math.floor(g / count);
+                b = Math.floor(b / count);
+                const rgbaColor = `rgba(${r}, ${g}, ${b}, 0.48)`;
+
+                // Apply the color to the background
+                document.querySelector('.cardMobile').style.backgroundColor = rgbaColor;
+            };
+
+            // Set the crossOrigin attribute before loading
+            img.crossOrigin = "anonymous"; // Set this before the image loads
+        }
+
+        // Run the function to set background color
+        setBackgroundFromImage();
+    </script>
+</body>
+</html>

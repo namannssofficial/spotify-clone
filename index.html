@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spotify - Web Player: Music for everyone</title>
+    <link rel="shortcut icon" href="https://open.spotifycdn.com/cdn/images/favicon16.1c487bff.png" type="image/x-icon">
+    
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="utility.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="header  align-items">
+                <div class="logo">
+                    <img class="logo"  src="logo/logo.svg" alt="">
+                </div>
+                <div class="search-home flex">
+                    <div class="home">
+                        <img src="logo/home.svg" alt="">
+                    </div>
+                    <div class="search flex align-items">
+                        <img src="logo/sarch.svg" alt="">
+                        <input  data-testid="search-input" type="search" placeholder="What do you want to play?" value="" tabindex="0">
+                        <div class='line'>
+                        </div>
+                    </div>
+                </div>
+                <div class="sign-login">
+                    <div class="sign">
+                        <button>Sign up</button>
+                    </div>
+                    <div class="login">
+                        <button>Log in</button>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <div class="contaner">
+        <div class="left bor">
+            <div class="library-text flex">
+                <div class="logo-library flex align-items">
+                    <img src="logo/library.svg" alt="">
+                    <div class="text flex align-items">Your Library</div>
+                </div>
+                <div class="plus flex justify-content align-items">
+                    <img src="logo/plus.svg" alt="">
+                </div>
+            </div>
+            <div class="library flex">
+                <div class="content-library flex ">
+                    <div class="songCard scroller">
+                        <ul>
+                        </ul>
+                    </div>
+                </div>
+                <div class="PrivacyPolicy-English">
+                    <div class="PrivacyPolicy flex">
+                        <div class="Policy-text flex">
+                            <div class="Privacy">Legal</div>
+                            <div class="Privacy">Safety & Privacy Center</div>
+                            <div class="Privacy">Privacy Policy</div>
+                            <div class="Privacy">Cookies</div>
+                            <div class="Privacy">About Ads</div>
+                            <div class="Privacy">Accessibility</div>
+                        </div>
+                        <div class="cookies">Cookies</div>
+                    </div>
+                    <div class="English">
+                        <div class="div-E flex justify-content align-items">
+                            <img src="logo/word.svg" alt="">
+                            <div class="eText">
+                                English
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="right bor">
+            <div class="card scroller">
+                <div class="popularAlbumsText">
+                    <p>Popular albums</p>
+                </div>
+                <div class="Albums-card">
+                </div>
+            </div>
+            <div class="boxMobile">
+                
+            </div>
+            <div class="playBar">
+                <div class="songInfo">
+                    
+                </div>
+                <div class="playSeekbar">
+                    <div class="songbtn">
+                        <div class="playMove">
+                            <button>
+                                <img id="previous" class="previous" src="logo/move1.svg" alt="">
+                            </button>
+                        </div>
+                        <div class="playsong">
+                            <button>
+                                <img id ="play" src="logo/playsong.svg" alt="">
+                            </button>
+                        </div>
+                        <div class="playMove">
+                            <button>
+                                <img id="next" class="next" src="logo/move2.svg" alt="">
+                            </button>
+                        </div>
+                        <div class="cardBtn" id="toggleBtn">
+                            <img src="logo/cardMobile.svg" alt="">
+                        </div>
+                    </div>
+                    <div class="seekbar">
+                        <div class="startingTime">00:00</div>
+                        <div class="seek">
+                            <div class="circle">
+                            </div>
+                        </div>
+                        <div class="endingTime">00:00</div>
+                    </div>
+                </div>
+                <div class="volumeBar">
+                    <div class="volIcon">
+                        <img src="logo/volplus.svg" alt="">
+                    </div>
+                    <div class="voltime">
+                        <input type="range" name="volume" id="">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+    <script>
+        
+    </script>
+</body>
+</html>
